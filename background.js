@@ -2,7 +2,7 @@
  * @Author: WayneFerdon wayneferdon@hotmail.com
  * @Date: 2026-05-29 16:46:01
  * @LastEditors: WayneFerdon wayneferdon@hotmail.com
- * @LastEditTime: 2026-09-01 23:19:49
+ * @LastEditTime: 2026-12-05 23:56:21
  * @FilePath: \Auto-Refresh-Chronium\background.js
  * ----------------------------------------------------------------
  * Licensed to the .NET Foundation under one or more agreements.
@@ -757,7 +757,7 @@ async function getFocusEmulationTargetTabs(settings) {
 
 	return tabs.filter(tab =>
 		tab.url &&
-		(tab.url.startsWith('http://') || tab.url.startsWith('https://'))
+		(tab.url.startsWith('http://') || tab.url.startsWith('https://') || tab.url.startsWith('file://'))
 	);
 }
 
